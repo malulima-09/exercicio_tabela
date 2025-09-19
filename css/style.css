@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+table{
+    border: 1px #ccc solid;
+}
+
+th,
+td {
+    padding: 10px;
+}
+
+th:nth-child(1) {
+    background-color: rgb(223, 220, 220);
+    color: black;
+}
+
+th:nth-child(2) {
+    background-color: rgba(101, 91, 91, 0.926);
+    color: white;
+}
+
+th:nth-child(3) {
+    background-color: red;
+    color: white;
+}
+
+th:nth-child(4) {
+    background-color: green;
+    color: white;
+}
+.td-avancar{
+    background-color: rgb(223, 220, 220);
+}
+.btn{
+    padding: 7px;
+    border: 1px #ccc solid;
+    color: purple;
+    text-decoration: none;
+}
+.botao{
+    padding: 7px;
+    border: 1px #ccc solid;
+    color: white;
+    text-decoration: none;
+    background-color: red;
+}
+.btn{
+    padding: 7px;
+    border: 1px #ccc solid;
+    color: purple;
+    text-decoration: none;
+}
+.texto{
+    width: 200px;
+}
